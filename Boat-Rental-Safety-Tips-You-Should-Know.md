@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/87846a8c-ff7a-4cdc-8a35-512ecda40c53)
+
+
 Renting a boat is one of the best ways to enjoy the open water, especially in a vibrant destination like Fort Lauderdale. Whether you're planning a family outing, a romantic sunset cruise, or a fun day with friends, safety should always be your top priority. Before heading out, it’s important to understand a few key guidelines that can keep your experience enjoyable and accident-free. Choosing a [top-rated boat rental service in Fort Lauderdale](https://ftlcharters.com/) is the first step toward a smooth and secure boating adventure.
 
 ## Know the Rules of the Water
